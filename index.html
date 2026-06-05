@@ -1,0 +1,561 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;InteriorLux Auctions&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">:root{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--gold:#d4af37;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--dark:#121212;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--light:#f5f5f5;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">*{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-sizing:border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family:Poppins,sans-serif;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#f8f6f3;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#333;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">header{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:var(--dark);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:15px 5%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.logo{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:700;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.nav-buttons button{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-left:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor:pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.btn{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:10px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:600;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:70vh;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:</p>
+<p class="p1"><span class="Apple-converted-space">    </span>linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),</p>
+<p class="p1"><span class="Apple-converted-space">    </span>url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&amp;fit=crop&amp;w=1600&amp;q=80');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-size:cover;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-position:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero h1{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:4rem;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.section{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:60px 5%;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.cards{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-columns:repeat(auto-fit,minmax(320px,1fr));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 8px 20px rgba(0,0,0,.08);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card img{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:220px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>object-fit:cover;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card-body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.price{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:var(--gold);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:26px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:bold;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:10px 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.bid-controls{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:15px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.bid-controls input{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex:1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.bid-btn{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:var(--dark);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:10px 15px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.auto-bid{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.history{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:50px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.history-item{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom:1px solid #eee;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.account-box{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:25px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:15px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.modal{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:fixed;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inset:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:rgba(0,0,0,.65);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.modal-content{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:350px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.modal-content input,</p>
+<p class="p1">.modal-content select{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:12px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.close{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>float:right;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:22px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.user-status{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">footer{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#111;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:40px;</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="logo"&gt;InteriorLux&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span id="userStatus" class="user-status"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Guest</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/span&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="nav-buttons"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="btn" onclick="openModal()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Login / Register</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Luxury Interior Design Auctions&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Bid on exclusive designer furniture and décor.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Live Auctions&lt;/h2&gt;</p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="cards"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card-body"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Designer Sofa&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;Vendor: Modern Living Studio&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="price" id="price1"&gt;$2500&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="bid-controls"&gt;</p>
+<p class="p1">&lt;input type="number" id="bid1" placeholder="Bid Amount"&gt;</p>
+<p class="p1">&lt;button class="bid-btn" onclick="placeBid(1)"&gt;</p>
+<p class="p1">Bid</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="auto-bid"&gt;</p>
+<p class="p1">&lt;input type="number" id="auto1" placeholder="Auto Bid Max"&gt;</p>
+<p class="p1">&lt;button class="btn" onclick="setAutoBid(1)"&gt;</p>
+<p class="p1">Set Auto Bid</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card-body"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Luxury Chandelier&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;Vendor: Elite Interiors&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="price" id="price2"&gt;$1800&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="bid-controls"&gt;</p>
+<p class="p1">&lt;input type="number" id="bid2" placeholder="Bid Amount"&gt;</p>
+<p class="p1">&lt;button class="bid-btn" onclick="placeBid(2)"&gt;</p>
+<p class="p1">Bid</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="auto-bid"&gt;</p>
+<p class="p1">&lt;input type="number" id="auto2" placeholder="Auto Bid Max"&gt;</p>
+<p class="p1">&lt;button class="btn" onclick="setAutoBid(2)"&gt;</p>
+<p class="p1">Set Auto Bid</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="account-box"&gt;</p>
+<p class="p1">&lt;h2&gt;Designer / Vendor Account&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;</p>
+<p class="p1">Registered designers can list furniture,</p>
+<p class="p1">decor pieces, lighting, rugs, and complete</p>
+<p class="p1">interior collections for auction.</p>
+<p class="p1">&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="btn"&gt;</p>
+<p class="p1">Create Auction Listing</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="history"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Auction History&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="historyList"&gt;</p>
+<p class="p1">No bids yet.</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1">© 2026 InteriorLux Auctions</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="modal" id="modal"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="modal-content"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;span class="close" onclick="closeModal()"&gt;</p>
+<p class="p1">×</p>
+<p class="p1">&lt;/span&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Register / Login&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input id="name" placeholder="Name"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;select id="role"&gt;</p>
+<p class="p1">&lt;option&gt;User&lt;/option&gt;</p>
+<p class="p1">&lt;option&gt;Designer&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="btn" onclick="registerUser()"&gt;</p>
+<p class="p1">Continue</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">let currentUser =</p>
+<p class="p1">JSON.parse(localStorage.getItem("user")) || null;</p>
+<p class="p2"><br></p>
+<p class="p1">let prices = {</p>
+<p class="p1">1:2500,</p>
+<p class="p1">2:1800</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">let autoBids = {};</p>
+<p class="p2"><br></p>
+<p class="p1">function refreshUser(){</p>
+<p class="p2"><br></p>
+<p class="p1">if(currentUser){</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("userStatus")</p>
+<p class="p1">.innerText =</p>
+<p class="p1">currentUser.name +</p>
+<p class="p1">" (" +</p>
+<p class="p1">currentUser.role +</p>
+<p class="p1">")";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">refreshUser();</p>
+<p class="p2"><br></p>
+<p class="p1">function openModal(){</p>
+<p class="p1">document.getElementById("modal")</p>
+<p class="p1">.style.display="flex";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function closeModal(){</p>
+<p class="p1">document.getElementById("modal")</p>
+<p class="p1">.style.display="none";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function registerUser(){</p>
+<p class="p2"><br></p>
+<p class="p1">const name =</p>
+<p class="p1">document.getElementById("name").value;</p>
+<p class="p2"><br></p>
+<p class="p1">const role =</p>
+<p class="p1">document.getElementById("role").value;</p>
+<p class="p2"><br></p>
+<p class="p1">if(!name){</p>
+<p class="p1">alert("Enter name");</p>
+<p class="p1">return;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">currentUser = {</p>
+<p class="p1">name,</p>
+<p class="p1">role</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">localStorage.setItem(</p>
+<p class="p1">"user",</p>
+<p class="p1">JSON.stringify(currentUser)</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">refreshUser();</p>
+<p class="p2"><br></p>
+<p class="p1">closeModal();</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function addHistory(text){</p>
+<p class="p2"><br></p>
+<p class="p1">let history =</p>
+<p class="p1">JSON.parse(</p>
+<p class="p1">localStorage.getItem("history")</p>
+<p class="p1">) || [];</p>
+<p class="p2"><br></p>
+<p class="p1">history.unshift(text);</p>
+<p class="p2"><br></p>
+<p class="p1">localStorage.setItem(</p>
+<p class="p1">"history",</p>
+<p class="p1">JSON.stringify(history)</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">renderHistory();</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function renderHistory(){</p>
+<p class="p2"><br></p>
+<p class="p1">let history =</p>
+<p class="p1">JSON.parse(</p>
+<p class="p1">localStorage.getItem("history")</p>
+<p class="p1">) || [];</p>
+<p class="p2"><br></p>
+<p class="p1">let html="";</p>
+<p class="p2"><br></p>
+<p class="p1">history.forEach(item=&gt;{</p>
+<p class="p2"><br></p>
+<p class="p1">html += `</p>
+<p class="p1">&lt;div class="history-item"&gt;</p>
+<p class="p1">${item}</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">`;</p>
+<p class="p2"><br></p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById(</p>
+<p class="p1">"historyList"</p>
+<p class="p1">).innerHTML =</p>
+<p class="p1">html || "No bids yet.";</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">renderHistory();</p>
+<p class="p2"><br></p>
+<p class="p1">function placeBid(id){</p>
+<p class="p2"><br></p>
+<p class="p1">if(!currentUser){</p>
+<p class="p2"><br></p>
+<p class="p1">alert("Login first");</p>
+<p class="p1">return;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">let bid =</p>
+<p class="p1">Number(</p>
+<p class="p1">document.getElementById(</p>
+<p class="p1">"bid"+id</p>
+<p class="p1">).value</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">if(</p>
+<p class="p1">bid &lt;= prices[id]</p>
+<p class="p1">){</p>
+<p class="p2"><br></p>
+<p class="p1">alert(</p>
+<p class="p1">"Bid must exceed current price"</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">return;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">prices[id]=bid;</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById(</p>
+<p class="p1">"price"+id</p>
+<p class="p1">).innerText =</p>
+<p class="p1">"$"+bid;</p>
+<p class="p2"><br></p>
+<p class="p1">addHistory(</p>
+<p class="p1">`${currentUser.name}</p>
+<p class="p1">bid $${bid}</p>
+<p class="p1">on Item ${id}`</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">runAutoBid(id);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function setAutoBid(id){</p>
+<p class="p2"><br></p>
+<p class="p1">const amount =</p>
+<p class="p1">Number(</p>
+<p class="p1">document.getElementById(</p>
+<p class="p1">"auto"+id</p>
+<p class="p1">).value</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">autoBids[id]=amount;</p>
+<p class="p2"><br></p>
+<p class="p1">alert(</p>
+<p class="p1">"Auto bid set to $" +</p>
+<p class="p1">amount</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function runAutoBid(id){</p>
+<p class="p2"><br></p>
+<p class="p1">if(autoBids[id] &amp;&amp;</p>
+<p class="p1">prices[id] &lt; autoBids[id]){</p>
+<p class="p2"><br></p>
+<p class="p1">prices[id]+=100;</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById(</p>
+<p class="p1">"price"+id</p>
+<p class="p1">).innerText =</p>
+<p class="p1">"$"+prices[id];</p>
+<p class="p2"><br></p>
+<p class="p1">addHistory(</p>
+<p class="p1">`Auto-bid increased</p>
+<p class="p1">Item ${id}</p>
+<p class="p1">to $${prices[id]}`</p>
+<p class="p1">);</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
